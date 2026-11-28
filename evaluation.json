@@ -1,0 +1,404 @@
+{
+  "model": "Frozen DINOv2-small INT8; CLS and valid-patch mean; L2 logistic regression",
+  "encoder_source": "https://huggingface.co/onnx-community/dinov2-small/resolve/8b1f705a3a7f6f062f6bdd21986c1583d3ef105d/onnx/model_int8.onnx",
+  "encoder_sha256": "dfce54a839b491f395c516350ebb4a78f947e9170a6beac0f2bc5638e0f09d61",
+  "dataset_manifest_sha256": "efe2229a8fd063ed15da02450f0bc4cc4366a6c14d5f4d570eae6e863ce05c7d",
+  "classifier_sha256": "6d9ef662d3c65cb6c4a695ae72c0af891ceb39334ee9fbea6a13bbb7022e481e",
+  "labels": {
+    "seedling": "Cây con",
+    "vegetative": "Phát triển thân lá",
+    "flowering": "Hoa đang nở",
+    "fruiting": "Quả trên cây"
+  },
+  "selection": {
+    "best": {
+      "kernel_gamma": 0.0,
+      "C": 10.0,
+      "validation_macro_f1": 1.0,
+      "validation_log_loss": 0.03210010166509653
+    },
+    "trials": [
+      {
+        "kernel_gamma": 0.0,
+        "C": 0.1,
+        "validation_macro_f1": 1.0,
+        "validation_log_loss": 0.1580730717983517
+      },
+      {
+        "kernel_gamma": 0.0,
+        "C": 1.0,
+        "validation_macro_f1": 1.0,
+        "validation_log_loss": 0.0603714266250331
+      },
+      {
+        "kernel_gamma": 0.0,
+        "C": 10.0,
+        "validation_macro_f1": 1.0,
+        "validation_log_loss": 0.03210010166509653
+      },
+      {
+        "kernel_gamma": 4.0,
+        "C": 0.1,
+        "validation_macro_f1": 0.9017857142857143,
+        "validation_log_loss": 0.6165998399722195
+      },
+      {
+        "kernel_gamma": 4.0,
+        "C": 1.0,
+        "validation_macro_f1": 0.9666666666666667,
+        "validation_log_loss": 0.2658232645214738
+      },
+      {
+        "kernel_gamma": 4.0,
+        "C": 10.0,
+        "validation_macro_f1": 0.9666666666666667,
+        "validation_log_loss": 0.12141247688462178
+      }
+    ],
+    "temperature": 0.6500053144600062,
+    "similarity_floor": 0.6369804739952087,
+    "min_score": 0.65
+  },
+  "splits": {
+    "train": {
+      "images": 129,
+      "groups": 97,
+      "correct": 129,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "train_majority_baseline": 0.2558139534883721,
+      "mean_group_accuracy": 1.0,
+      "class_counts": {
+        "seedling": 31,
+        "vegetative": 32,
+        "flowering": 33,
+        "fruiting": 33
+      },
+      "class_order": [
+        "seedling",
+        "vegetative",
+        "flowering",
+        "fruiting"
+      ],
+      "confusion": [
+        [
+          31,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          32,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          33,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          33
+        ]
+      ],
+      "by_class": {
+        "seedling": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 31.0
+        },
+        "vegetative": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 32.0
+        },
+        "flowering": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 33.0
+        },
+        "fruiting": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 33.0
+        }
+      },
+      "by_source": {
+        "Flickr": {
+          "images": 24,
+          "correct": 24,
+          "class_counts": {
+            "seedling": 22,
+            "vegetative": 1,
+            "fruiting": 1
+          }
+        },
+        "TomatoMAP": {
+          "images": 56,
+          "correct": 56,
+          "class_counts": {
+            "vegetative": 25,
+            "flowering": 16,
+            "fruiting": 15
+          }
+        },
+        "Wikimedia Commons": {
+          "images": 18,
+          "correct": 18,
+          "class_counts": {
+            "seedling": 9,
+            "flowering": 3,
+            "fruiting": 6
+          }
+        },
+        "iNaturalist": {
+          "images": 31,
+          "correct": 31,
+          "class_counts": {
+            "vegetative": 6,
+            "flowering": 14,
+            "fruiting": 11
+          }
+        }
+      },
+      "with_suggestion": 129,
+      "correct_with_suggestion": 129,
+      "needs_review": 0
+    },
+    "val": {
+      "images": 31,
+      "groups": 26,
+      "correct": 31,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "train_majority_baseline": 0.25806451612903225,
+      "mean_group_accuracy": 1.0,
+      "class_counts": {
+        "seedling": 7,
+        "vegetative": 8,
+        "flowering": 8,
+        "fruiting": 8
+      },
+      "class_order": [
+        "seedling",
+        "vegetative",
+        "flowering",
+        "fruiting"
+      ],
+      "confusion": [
+        [
+          7,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          8
+        ]
+      ],
+      "by_class": {
+        "seedling": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 7.0
+        },
+        "vegetative": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "flowering": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "fruiting": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        }
+      },
+      "by_source": {
+        "Flickr": {
+          "images": 5,
+          "correct": 5,
+          "class_counts": {
+            "seedling": 5
+          }
+        },
+        "TomatoMAP": {
+          "images": 14,
+          "correct": 14,
+          "class_counts": {
+            "vegetative": 6,
+            "flowering": 4,
+            "fruiting": 4
+          }
+        },
+        "Wikimedia Commons": {
+          "images": 7,
+          "correct": 7,
+          "class_counts": {
+            "seedling": 1,
+            "flowering": 3,
+            "fruiting": 3
+          }
+        },
+        "iNaturalist": {
+          "images": 5,
+          "correct": 5,
+          "class_counts": {
+            "seedling": 1,
+            "vegetative": 2,
+            "flowering": 1,
+            "fruiting": 1
+          }
+        }
+      },
+      "with_suggestion": 29,
+      "correct_with_suggestion": 29,
+      "needs_review": 2
+    },
+    "test": {
+      "images": 40,
+      "groups": 29,
+      "correct": 38,
+      "accuracy": 0.95,
+      "macro_f1": 0.949937343358396,
+      "train_majority_baseline": 0.25,
+      "mean_group_accuracy": 0.9310344827586207,
+      "class_counts": {
+        "seedling": 10,
+        "vegetative": 10,
+        "flowering": 10,
+        "fruiting": 10
+      },
+      "class_order": [
+        "seedling",
+        "vegetative",
+        "flowering",
+        "fruiting"
+      ],
+      "confusion": [
+        [
+          9,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          10
+        ]
+      ],
+      "by_class": {
+        "seedling": {
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1-score": 0.9473684210526315,
+          "support": 10.0
+        },
+        "vegetative": {
+          "precision": 0.9,
+          "recall": 0.9,
+          "f1-score": 0.9,
+          "support": 10.0
+        },
+        "flowering": {
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1-score": 0.9523809523809523,
+          "support": 10.0
+        },
+        "fruiting": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10.0
+        }
+      },
+      "by_source": {
+        "Flickr": {
+          "images": 10,
+          "correct": 8,
+          "class_counts": {
+            "seedling": 7,
+            "vegetative": 2,
+            "fruiting": 1
+          }
+        },
+        "TomatoMAP": {
+          "images": 18,
+          "correct": 18,
+          "class_counts": {
+            "vegetative": 8,
+            "flowering": 5,
+            "fruiting": 5
+          }
+        },
+        "Wikimedia Commons": {
+          "images": 6,
+          "correct": 6,
+          "class_counts": {
+            "seedling": 3,
+            "flowering": 2,
+            "fruiting": 1
+          }
+        },
+        "iNaturalist": {
+          "images": 6,
+          "correct": 6,
+          "class_counts": {
+            "flowering": 3,
+            "fruiting": 3
+          }
+        }
+      },
+      "with_suggestion": 36,
+      "correct_with_suggestion": 36,
+      "needs_review": 4
+    }
+  }
+}

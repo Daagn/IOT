@@ -1,0 +1,24 @@
+{
+  "dataset": "https://github.com/Dalaoyuan2020/greenhouse-tomato-canopy-dataset",
+  "revision": "1a2930bd0a1a7e6e84a4c76bab979def1c2e8e89",
+  "split": "spring_greenhouse",
+  "tested_on": "120 archived 720px previews. Reference labels describe a dated crop population. Predictions seedling and vegetative are mapped to the reference seedling class.",
+  "images": 120,
+  "correct": 52,
+  "accepted": 13,
+  "accepted_correct": 0,
+  "stages": {
+    "seedling": {
+      "count": 52,
+      "correct": 52
+    },
+    "flowering": {
+      "count": 40,
+      "correct": 0
+    },
+    "fruiting": {
+      "count": 28,
+      "correct": 0
+    }
+  }
+}

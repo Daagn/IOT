@@ -1,0 +1,32 @@
+﻿file,group_id,actual,prediction,score,nearest_similarity,needs_review
+anh/01_cay_con/commons_80468723.jpg,Wikimedia Commons:photographer:MOs810,seedling,seedling,1.0000000,0.819129,False
+anh/01_cay_con/field_30b14131421d10e7.jpg,Flickr:photographer:goblinbox_(queen_of_ad_hoc_bento),seedling,seedling,0.9937235,0.739144,False
+anh/01_cay_con/field_5a7062375f8d9df4.jpg,Flickr:photographer:Dakiny,seedling,seedling,0.9693360,0.643328,False
+anh/01_cay_con/field_c1b2bb2ae7cc9b79.jpg,Flickr:photographer:amandabhslater,seedling,seedling,0.9999225,0.727619,False
+anh/01_cay_con/field_c263b4b0b71d35c9.jpg,Flickr:photographer:goblinbox_(queen_of_ad_hoc_bento),seedling,seedling,0.9971672,0.784897,False
+anh/01_cay_con/field_e73489fe81d2f2e7.jpg,Flickr:photographer:amandabhslater,seedling,seedling,0.9999927,0.646194,False
+anh/01_cay_con/inat_70592791.jpg,iNaturalist:photographer:ch3chia,seedling,seedling,0.9991411,0.649074,False
+anh/02_phat_trien_la/field_99bae826683ebaad.jpg,iNaturalist:photographer:Martin Kalfatovic,vegetative,vegetative,0.9998697,0.752906,False
+anh/02_phat_trien_la/field_f9d4ba784f637f1a.jpg,iNaturalist:photographer:jamie-aa,vegetative,vegetative,0.6196107,0.661801,True
+anh/02_phat_trien_la/plant_118277766c94c8df.jpg,TomatoMAP:plant_46,vegetative,vegetative,0.9999708,0.938054,False
+anh/02_phat_trien_la/plant_a2b8c3f449f158e2.jpg,TomatoMAP:plant_51,vegetative,vegetative,0.9999834,0.922951,False
+anh/02_phat_trien_la/plant_bb98a416508b1dab.jpg,TomatoMAP:plant_61,vegetative,vegetative,0.9999950,0.921920,False
+anh/02_phat_trien_la/tomatomap_V01.jpg,TomatoMAP:plant_42,vegetative,vegetative,0.9994147,0.919640,False
+anh/02_phat_trien_la/tomatomap_V16.jpg,TomatoMAP:plant_26,vegetative,vegetative,0.9991095,0.932214,False
+anh/02_phat_trien_la/tomatomap_V21.jpg,TomatoMAP:plant_59,vegetative,vegetative,0.9999899,0.916781,False
+anh/03_hoa_no/commons_17978484.jpg,Wikimedia Commons:photographer:Philmarin,flowering,flowering,0.9907865,0.657986,False
+anh/03_hoa_no/commons_35103906.jpg,Wikimedia Commons:photographer:Alessio Sbarbaro User_talk:Yoggysot,flowering,flowering,0.9992848,0.699544,False
+anh/03_hoa_no/commons_3660957.jpg,Wikimedia Commons:photographer:DXLINH,flowering,flowering,0.9999213,0.712428,False
+anh/03_hoa_no/inat_325128308.jpg,iNaturalist:photographer:Ilkka Tuunainen,flowering,flowering,0.9999942,0.777263,False
+anh/03_hoa_no/plant_2f9770554f6bca0e.jpg,TomatoMAP:plant_9,flowering,flowering,0.9999962,0.931883,False
+anh/03_hoa_no/plant_56ba5b75b3740400.jpg,TomatoMAP:plant_26,flowering,flowering,0.9999049,0.883682,False
+anh/03_hoa_no/plant_e91280babb7b4741.jpg,TomatoMAP:plant_27,flowering,flowering,0.9965180,0.833963,False
+anh/03_hoa_no/plant_f37d72c39fe90bac.jpg,TomatoMAP:plant_8,flowering,flowering,0.9995410,0.843122,False
+anh/04_qua_tren_cay/commons_151125352.jpg,Wikimedia Commons:photographer:Jennifer C.,fruiting,fruiting,0.9999963,0.828760,False
+anh/04_qua_tren_cay/commons_20081115.jpg,Wikimedia Commons:photographer:Caroline Léna Becker,fruiting,fruiting,0.9997911,0.762964,False
+anh/04_qua_tren_cay/commons_24760283.jpg,Wikimedia Commons:photographer:Naposia,fruiting,fruiting,0.9999981,0.780086,False
+anh/04_qua_tren_cay/inat_93154894.jpg,iNaturalist:photographer:helmlingen.net,fruiting,fruiting,0.9994832,0.617938,True
+anh/04_qua_tren_cay/plant_638f8cc3da8c26f9.jpg,TomatoMAP:plant_19,fruiting,fruiting,0.9999500,0.839855,False
+anh/04_qua_tren_cay/plant_78b7e32d24f3fbe4.jpg,TomatoMAP:plant_39,fruiting,fruiting,0.9958026,0.865765,False
+anh/04_qua_tren_cay/tomatomap_Q01.jpg,TomatoMAP:plant_26,fruiting,fruiting,0.9999055,0.815874,False
+anh/04_qua_tren_cay/tomatomap_Q06.jpg,TomatoMAP:plant_9,fruiting,fruiting,0.9999997,0.871898,False
